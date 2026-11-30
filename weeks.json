@@ -3678,5 +3678,282 @@
         "nc": "unique guests with a New Client Stretch sale"
       }
     }
+  },
+  {
+    "id": "2026-11-23",
+    "label": "Nov 23 - Nov 29, 2026",
+    "shortLabel": "Nov 23 - Nov 29",
+    "totalValC": 9250,
+    "isAuto": true,
+    "alert": "<span style=\"background:#111;color:#BBC4CB;padding:2px 8px;font-family:Oswald,sans-serif;font-size:10px;letter-spacing:2px;margin-right:8px;\">AUTO</span>Revenue down 18% WoW ($9249.63). New clients: 2 combined.",
+    "loc": {
+      "lanham": {
+        "tv": 6626.99,
+        "rev": 2484.83,
+        "prod": 15.6,
+        "rb": 63.6,
+        "nc": 1,
+        "neft": "0/$0",
+        "neftC": 0,
+        "neftV": 0,
+        "reft": 3947,
+        "mcan": 0,
+        "ret": 20.16,
+        "tkt": 138,
+        "onl": 0,
+        "ug": 33,
+        "disc": 488,
+        "pr": 0,
+        "invC": 37,
+        "rebC": 7,
+        "revCats": [
+          2485,
+          3947,
+          0,
+          20
+        ],
+        "svc": {
+          "Stretch @ The Loft": 15,
+          "New Client Stretch": 1,
+          "Dr Akmal": 1
+        },
+        "bsrc": {
+          "Zenoti": 37
+        },
+        "ml": {
+          "open": 68331,
+          "sold": 3947,
+          "red": 1046,
+          "can": 0,
+          "close": 71232
+        },
+        "pl": {
+          "open": 23713,
+          "sold": 0,
+          "red": 0,
+          "exp": 0,
+          "close": 23713
+        }
+      },
+      "bethesda": {
+        "tv": 2622.64,
+        "rev": 2217.5,
+        "prod": 42.2,
+        "rb": 70,
+        "nc": 1,
+        "neft": "0/$0",
+        "neftC": 0,
+        "neftV": 0,
+        "reft": 279,
+        "mcan": 0,
+        "ret": 126.14,
+        "tkt": 158,
+        "onl": 0,
+        "ug": 14,
+        "disc": 595,
+        "pr": 0,
+        "invC": 15,
+        "rebC": 7,
+        "revCats": [
+          2218,
+          279,
+          0,
+          126
+        ],
+        "svc": {
+          "New Client Stretch": 1,
+          "Stretch @ The Loft": 12
+        },
+        "bsrc": {
+          "Zenoti": 15
+        },
+        "ml": {
+          "open": 41851,
+          "sold": 279,
+          "red": 1457,
+          "can": 0,
+          "close": 40673
+        },
+        "pl": {
+          "open": 21818,
+          "sold": 0,
+          "red": 0,
+          "exp": 0,
+          "close": 21818
+        }
+      }
+    },
+    "memberships": [
+      {
+        "n": "Chantay Moye",
+        "loc": "Lanham",
+        "plan": "LIFESTYLE FLEX",
+        "type": "rec",
+        "date": "11/28",
+        "val": 349
+      },
+      {
+        "n": "Lisa Charaf",
+        "loc": "Lanham",
+        "plan": "LIFESTYLE FLEX",
+        "type": "rec",
+        "date": "11/25",
+        "val": 349
+      },
+      {
+        "n": "Aaron Montgomery",
+        "loc": "Lanham",
+        "plan": "LIFESTYLE FLEX",
+        "type": "rec",
+        "date": "11/24",
+        "val": 349
+      },
+      {
+        "n": "Dr. Lenese Barnes Barnes",
+        "loc": "Lanham",
+        "plan": "PARTNER FLEX",
+        "type": "rec",
+        "date": "11/27",
+        "val": 329
+      },
+      {
+        "n": "Reshanda Adams Barnett",
+        "loc": "Lanham",
+        "plan": "PARTNER FLEX",
+        "type": "rec",
+        "date": "11/25",
+        "val": 329
+      },
+      {
+        "n": "Vivian Carter",
+        "loc": "Lanham",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "11/29",
+        "val": 299
+      },
+      {
+        "n": "Datrell Ward",
+        "loc": "Lanham",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "11/29",
+        "val": 299
+      },
+      {
+        "n": "Ashley Walter",
+        "loc": "Lanham",
+        "plan": "Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "11/28",
+        "val": 279
+      },
+      {
+        "n": "Mercedes White",
+        "loc": "Lanham",
+        "plan": "Donotuse-Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "11/28",
+        "val": 279
+      },
+      {
+        "n": "Kandace Latson",
+        "loc": "Lanham",
+        "plan": "Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "11/27",
+        "val": 279
+      },
+      {
+        "n": "Dominique Pender",
+        "loc": "Lanham",
+        "plan": "Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "11/26",
+        "val": 279
+      },
+      {
+        "n": "Erika Washington",
+        "loc": "Lanham",
+        "plan": "Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "11/25",
+        "val": 279
+      },
+      {
+        "n": "Jimmy Jimmy Sanders",
+        "loc": "Bethesda",
+        "plan": "Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "11/27",
+        "val": 279
+      },
+      {
+        "n": "Kelly Taylor",
+        "loc": "Lanham",
+        "plan": "Donotuse-Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "11/24",
+        "val": 249
+      }
+    ],
+    "combined": {
+      "tv": 9249.63,
+      "rev": 4702.33,
+      "nc": 2,
+      "prod": 20,
+      "rb": 66.7,
+      "completed": 21,
+      "bookedHours": 38.5,
+      "scheduledHours": 192.5,
+      "invC": 52,
+      "apptC": 30,
+      "cancelled": 0,
+      "noshow": 1,
+      "service": 4702.33,
+      "product": 146.3,
+      "membership": 4226,
+      "packageRev": 0,
+      "reftC": 14,
+      "reft": 4226,
+      "pkgC": 0,
+      "pkgV": 0
+    },
+    "mtd": {
+      "tv": 54302.78,
+      "service": 31168.39,
+      "membership": 18883,
+      "packageRev": 2120,
+      "invC": 342
+    },
+    "wow": {
+      "tv": -1985.23,
+      "tvPct": -18,
+      "service": -3218.83,
+      "servicePct": -41,
+      "nc": -9,
+      "invC": -24,
+      "membership": 2410
+    },
+    "narrative": {
+      "tagline": "Revenue down 18% WoW ($9249.63). New clients: 2 combined.",
+      "watches": [
+        "LLM narrative unavailable: No text content. Shape={\"hasContent\":true,\"contentLen\":1,\"firstBlockType\":\"thinking\",\"stopReason\":\"max_tokens\",\"model\":\"claude-sonnet-5\",\"isError\":false,\"errorMsg\":null,\"usage\":{\"input_tokens\":1221,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_toke"
+      ]
+    },
+    "providersCount": 9,
+    "newEFTs": [],
+    "meta": {
+      "generatedAt": "2026-11-30T04:55:40.741Z",
+      "narrativeSource": "claude-sonnet-5",
+      "priorWeekChained": true,
+      "notes": {
+        "ml_red": "membership redemption split from services.redeemed proportional to membership sold ratio",
+        "pl_exp": "package expirations not derived from sales endpoint — set to 0",
+        "prod": "booked hours (non-cancelled, non-blockout appointments) / scheduled hours for practitioner roles",
+        "rb": "rebooked completed appointments / completed appointments",
+        "nc": "unique guests with a New Client Stretch sale"
+      }
+    }
   }
 ]
