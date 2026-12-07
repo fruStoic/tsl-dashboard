@@ -3955,5 +3955,345 @@
         "nc": "unique guests with a New Client Stretch sale"
       }
     }
+  },
+  {
+    "id": "2026-11-30",
+    "label": "Nov 30 - Dec 6, 2026",
+    "shortLabel": "Nov 30 - Dec 6",
+    "totalValC": 11725,
+    "isAuto": true,
+    "alert": "<span style=\"background:#111;color:#BBC4CB;padding:2px 8px;font-family:Oswald,sans-serif;font-size:10px;letter-spacing:2px;margin-right:8px;\">AUTO</span>Revenue up 28% WoW ($11725.3). New clients: 2 combined.",
+    "loc": {
+      "lanham": {
+        "tv": 9204.02,
+        "rev": 3907.66,
+        "prod": 23.3,
+        "rb": 64,
+        "nc": 2,
+        "neft": "1/$329",
+        "neftC": 1,
+        "neftV": 329,
+        "reft": 4586,
+        "mcan": 0,
+        "ret": 57.36,
+        "tkt": 145,
+        "onl": 0,
+        "ug": 39,
+        "disc": 1003,
+        "pr": 0,
+        "invC": 45,
+        "rebC": 16,
+        "revCats": [
+          3908,
+          4915,
+          0,
+          57
+        ],
+        "svc": {
+          "Stretch @ The Loft": 24,
+          "New Client Stretch": 2
+        },
+        "bsrc": {
+          "Zenoti": 45
+        },
+        "ml": {
+          "open": 71232,
+          "sold": 4915,
+          "red": 2891,
+          "can": 0,
+          "close": 73256
+        },
+        "pl": {
+          "open": 23713,
+          "sold": 0,
+          "red": 0,
+          "exp": 0,
+          "close": 23713
+        }
+      },
+      "bethesda": {
+        "tv": 2521.28,
+        "rev": 657,
+        "prod": 12.5,
+        "rb": 0,
+        "nc": 0,
+        "neft": "0/$0",
+        "neftC": 0,
+        "neftV": 0,
+        "reft": 1824,
+        "mcan": 0,
+        "ret": 40.28,
+        "tkt": 131,
+        "onl": 0,
+        "ug": 12,
+        "disc": 0,
+        "pr": 0,
+        "invC": 12,
+        "rebC": 0,
+        "revCats": [
+          657,
+          1824,
+          0,
+          40
+        ],
+        "svc": {
+          "Stretch @ The Loft": 3
+        },
+        "bsrc": {
+          "Zenoti": 12
+        },
+        "ml": {
+          "open": 40673,
+          "sold": 1824,
+          "red": 0,
+          "can": 0,
+          "close": 42497
+        },
+        "pl": {
+          "open": 21818,
+          "sold": 0,
+          "red": 0,
+          "exp": 0,
+          "close": 21818
+        }
+      }
+    },
+    "memberships": [
+      {
+        "n": "Kevin Bright",
+        "loc": "Lanham",
+        "plan": "FAMILY FLEX",
+        "type": "rec",
+        "date": "12/06",
+        "val": 599
+      },
+      {
+        "n": "Alana Scott",
+        "loc": "Lanham",
+        "plan": "LIFESTYLE FLEX",
+        "type": "rec",
+        "date": "12/01",
+        "val": 349
+      },
+      {
+        "n": "ADRIANNE GOODE",
+        "loc": "Lanham",
+        "plan": "LIFESTYLE FLEX",
+        "type": "rec",
+        "date": "11/30",
+        "val": 349
+      },
+      {
+        "n": "Claudia Chavez",
+        "loc": "Bethesda",
+        "plan": "LIFESTYLE FLEX",
+        "type": "rec",
+        "date": "12/04",
+        "val": 349
+      },
+      {
+        "n": "Jason Gilchrist",
+        "loc": "Lanham",
+        "plan": "PARTNER FLEX",
+        "type": "rec",
+        "date": "12/06",
+        "val": 329
+      },
+      {
+        "n": "Ramona Oliver",
+        "loc": "Lanham",
+        "plan": "PARTNER FLEX",
+        "type": "rec",
+        "date": "12/05",
+        "val": 329
+      },
+      {
+        "n": "Lashene Wilburn",
+        "loc": "Lanham",
+        "plan": "PARTNER FLEX",
+        "type": "new",
+        "date": "12/02",
+        "val": 329
+      },
+      {
+        "n": "Darius Moore",
+        "loc": "Lanham",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "12/05",
+        "val": 299
+      },
+      {
+        "n": "Darlene Slaughter",
+        "loc": "Lanham",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "12/05",
+        "val": 299
+      },
+      {
+        "n": "Kiristin Reid",
+        "loc": "Lanham",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "12/03",
+        "val": 299
+      },
+      {
+        "n": "Kia McCallister-Young",
+        "loc": "Lanham",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "11/30",
+        "val": 299
+      },
+      {
+        "n": "Cindy Alcala",
+        "loc": "Lanham",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "11/30",
+        "val": 299
+      },
+      {
+        "n": "Chanza Baytop",
+        "loc": "Lanham",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "11/30",
+        "val": 299
+      },
+      {
+        "n": "Criis Neal",
+        "loc": "Bethesda",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "12/05",
+        "val": 299
+      },
+      {
+        "n": "Danielle McCoy",
+        "loc": "Bethesda",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "12/04",
+        "val": 299
+      },
+      {
+        "n": "Isaiah Akomeah",
+        "loc": "Bethesda",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "12/03",
+        "val": 299
+      },
+      {
+        "n": "Brian Baylor",
+        "loc": "Bethesda",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "11/30",
+        "val": 299
+      },
+      {
+        "n": "Brenda Fleming",
+        "loc": "Lanham",
+        "plan": "Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "12/02",
+        "val": 279
+      },
+      {
+        "n": "Grace Mayberry",
+        "loc": "Lanham",
+        "plan": "Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "11/30",
+        "val": 279
+      },
+      {
+        "n": "Douglas Vereen",
+        "loc": "Lanham",
+        "plan": "Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "11/30",
+        "val": 279
+      },
+      {
+        "n": "Marvin Wilson",
+        "loc": "Bethesda",
+        "plan": "Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "11/30",
+        "val": 279
+      }
+    ],
+    "combined": {
+      "tv": 11725.3,
+      "rev": 4564.66,
+      "nc": 2,
+      "prod": 21.3,
+      "rb": 64,
+      "completed": 25,
+      "bookedHours": 27.5,
+      "scheduledHours": 129,
+      "invC": 57,
+      "apptC": 29,
+      "cancelled": 3,
+      "noshow": 0,
+      "service": 4564.66,
+      "product": 97.64,
+      "membership": 6739,
+      "packageRev": 0,
+      "reftC": 20,
+      "reft": 6410,
+      "pkgC": 0,
+      "pkgV": 0
+    },
+    "mtd": {
+      "tv": 9109.3,
+      "service": 4365.66,
+      "membership": 4357,
+      "packageRev": 0,
+      "invC": 47
+    },
+    "wow": {
+      "tv": 2599.67,
+      "tvPct": 28,
+      "service": -13.67,
+      "servicePct": 0,
+      "nc": 1,
+      "invC": 5,
+      "membership": 2513
+    },
+    "narrative": {
+      "tagline": "Revenue up 28% WoW ($11725.3). New clients: 2 combined.",
+      "watches": [
+        "LLM narrative unavailable: Unterminated string in JSON at position 553 (line 6 column 103)"
+      ]
+    },
+    "providersCount": 8,
+    "newEFTs": [
+      {
+        "n": "Lashene Wilburn",
+        "loc": "Lanham",
+        "plan": "PARTNER FLEX",
+        "type": "new",
+        "date": "12/02",
+        "val": 329
+      }
+    ],
+    "meta": {
+      "generatedAt": "2026-12-07T04:55:36.868Z",
+      "narrativeSource": "claude-sonnet-5",
+      "priorWeekChained": true,
+      "notes": {
+        "ml_red": "membership redemption split from services.redeemed proportional to membership sold ratio",
+        "pl_exp": "package expirations not derived from sales endpoint — set to 0",
+        "prod": "booked hours (non-cancelled, non-blockout appointments) / scheduled hours for practitioner roles",
+        "rb": "rebooked completed appointments / completed appointments",
+        "nc": "unique guests with a New Client Stretch sale"
+      }
+    }
   }
 ]
