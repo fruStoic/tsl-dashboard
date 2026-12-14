@@ -4295,5 +4295,259 @@
         "nc": "unique guests with a New Client Stretch sale"
       }
     }
+  },
+  {
+    "id": "2026-12-07",
+    "label": "Dec 7 - Dec 13, 2026",
+    "shortLabel": "Dec 7 - Dec 13",
+    "totalValC": 9735,
+    "isAuto": true,
+    "alert": "<span style=\"background:#111;color:#BBC4CB;padding:2px 8px;font-family:Oswald,sans-serif;font-size:10px;letter-spacing:2px;margin-right:8px;\">AUTO</span>Total revenue fell 15% WoW ($9,735 vs $11,506) on a membership sales drop from $6,739 to $3,659, partially offset by service revenue up 31% ($5,697 vs $4,345). Lanham TV fell $2,498 while Bethesda gained $727.<br><br><strong>Watch next week:</strong> <span style=\"display:inline-block;margin-right:14px;\">&bull; Zero new EFT memberships sold this week, directly tied to the membership sales decline — check if this is a pipeline gap or timing issue before next week's MTD close</span><span style=\"display:inline-block;margin-right:14px;\">&bull; Three Lanham providers (Muwwakkil, Walker, Blanchard) logged 0 booked hours against 37 scheduled and 0% rebook — confirm scheduling vs. demand mismatch at that location</span><span style=\"display:inline-block;margin-right:14px;\">&bull; Christian GoodeHill's rebook rate (43%) trails Lanham peers McQueen (86%) and Bethesda's Coley (85%) despite similar booked hours — watch for client retention drag</span>",
+    "loc": {
+      "lanham": {
+        "tv": 6706.33,
+        "rev": 3909.33,
+        "prod": 21.2,
+        "rb": 66.7,
+        "nc": 2,
+        "neft": "0/$0",
+        "neftC": 0,
+        "neftV": 0,
+        "reft": 2453,
+        "mcan": 0,
+        "ret": 0,
+        "tkt": 145,
+        "onl": 0,
+        "ug": 38,
+        "disc": 834,
+        "pr": 0,
+        "invC": 42,
+        "rebC": 12,
+        "revCats": [
+          3909,
+          2453,
+          0,
+          0
+        ],
+        "svc": {
+          "Stretch @ The Loft": 21,
+          "New Client Stretch": 2
+        },
+        "bsrc": {
+          "Zenoti": 42
+        },
+        "ml": {
+          "open": 73256,
+          "sold": 2453,
+          "red": 2118,
+          "can": 0,
+          "close": 73591
+        },
+        "pl": {
+          "open": 23713,
+          "sold": 0,
+          "red": 0,
+          "exp": 0,
+          "close": 23713
+        }
+      },
+      "bethesda": {
+        "tv": 3029,
+        "rev": 1788,
+        "prod": 58.3,
+        "rb": 84.6,
+        "nc": 1,
+        "neft": "0/$0",
+        "neftC": 0,
+        "neftV": 0,
+        "reft": 1206,
+        "mcan": 0,
+        "ret": 0,
+        "tkt": 128,
+        "onl": 0,
+        "ug": 17,
+        "disc": 561,
+        "pr": 0,
+        "invC": 19,
+        "rebC": 11,
+        "revCats": [
+          1788,
+          1206,
+          0,
+          0
+        ],
+        "svc": {
+          "Stretch @ The Loft": 13,
+          "New Client Stretch": 1
+        },
+        "bsrc": {
+          "Zenoti": 19
+        },
+        "ml": {
+          "open": 42497,
+          "sold": 1206,
+          "red": 1350,
+          "can": 0,
+          "close": 42353
+        },
+        "pl": {
+          "open": 21818,
+          "sold": 0,
+          "red": 0,
+          "exp": 0,
+          "close": 21818
+        }
+      }
+    },
+    "memberships": [
+      {
+        "n": "Darrell Smith",
+        "loc": "Lanham",
+        "plan": "FAMILY FLEX",
+        "type": "rec",
+        "date": "12/09",
+        "val": 599
+      },
+      {
+        "n": "Renee Carrion",
+        "loc": "Lanham",
+        "plan": "LIFESTYLE FLEX",
+        "type": "rec",
+        "date": "12/10",
+        "val": 349
+      },
+      {
+        "n": "Bouyea Amen El",
+        "loc": "Lanham",
+        "plan": "LIFESTYLE FLEX",
+        "type": "rec",
+        "date": "12/08",
+        "val": 349
+      },
+      {
+        "n": "Kimberly Spriggs",
+        "loc": "Lanham",
+        "plan": "LIFESTYLE FLEX",
+        "type": "rec",
+        "date": "12/07",
+        "val": 349
+      },
+      {
+        "n": "Danielle Weiss",
+        "loc": "Bethesda",
+        "plan": "PARTNER FLEX",
+        "type": "rec",
+        "date": "12/07",
+        "val": 329
+      },
+      {
+        "n": "T.Pope Pope",
+        "loc": "Lanham",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "12/08",
+        "val": 299
+      },
+      {
+        "n": "Mukul Nerurkar",
+        "loc": "Bethesda",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "12/10",
+        "val": 299
+      },
+      {
+        "n": "Monica Hayes",
+        "loc": "Bethesda",
+        "plan": "NEW Flex Plan 2x Month Membership",
+        "type": "rec",
+        "date": "12/07",
+        "val": 299
+      },
+      {
+        "n": "Toniere Lee",
+        "loc": "Lanham",
+        "plan": "Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "12/10",
+        "val": 279
+      },
+      {
+        "n": "Tovah May",
+        "loc": "Bethesda",
+        "plan": "Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "12/12",
+        "val": 279
+      },
+      {
+        "n": "Dana Plummer",
+        "loc": "Lanham",
+        "plan": "Donotuse-Stretch Flex Plan 2(50 min. sessions Per Month)",
+        "type": "rec",
+        "date": "12/12",
+        "val": 229
+      }
+    ],
+    "combined": {
+      "tv": 9735.33,
+      "rev": 5697.33,
+      "nc": 3,
+      "prod": 28.1,
+      "rb": 74.2,
+      "completed": 31,
+      "bookedHours": 36.5,
+      "scheduledHours": 130,
+      "invC": 61,
+      "apptC": 37,
+      "cancelled": 2,
+      "noshow": 2,
+      "service": 5697.33,
+      "product": 0,
+      "membership": 3659,
+      "packageRev": 0,
+      "reftC": 11,
+      "reft": 3659,
+      "pkgC": 0,
+      "pkgV": 0
+    },
+    "mtd": {
+      "tv": 18625.63,
+      "service": 9843.99,
+      "membership": 8016,
+      "packageRev": 0,
+      "invC": 107
+    },
+    "wow": {
+      "tv": -1770.97,
+      "tvPct": -15,
+      "service": 1351.67,
+      "servicePct": 31,
+      "nc": 1,
+      "invC": 5,
+      "membership": -3080
+    },
+    "narrative": {
+      "tagline": "Total revenue fell 15% WoW ($9,735 vs $11,506) on a membership sales drop from $6,739 to $3,659, partially offset by service revenue up 31% ($5,697 vs $4,345). Lanham TV fell $2,498 while Bethesda gained $727.",
+      "watches": [
+        "Zero new EFT memberships sold this week, directly tied to the membership sales decline — check if this is a pipeline gap or timing issue before next week's MTD close",
+        "Three Lanham providers (Muwwakkil, Walker, Blanchard) logged 0 booked hours against 37 scheduled and 0% rebook — confirm scheduling vs. demand mismatch at that location",
+        "Christian GoodeHill's rebook rate (43%) trails Lanham peers McQueen (86%) and Bethesda's Coley (85%) despite similar booked hours — watch for client retention drag"
+      ]
+    },
+    "providersCount": 8,
+    "newEFTs": [],
+    "meta": {
+      "generatedAt": "2026-12-14T04:55:37.512Z",
+      "narrativeSource": "claude-sonnet-5",
+      "priorWeekChained": true,
+      "notes": {
+        "ml_red": "membership redemption split from services.redeemed proportional to membership sold ratio",
+        "pl_exp": "package expirations not derived from sales endpoint — set to 0",
+        "prod": "booked hours (non-cancelled, non-blockout appointments) / scheduled hours for practitioner roles",
+        "rb": "rebooked completed appointments / completed appointments",
+        "nc": "unique guests with a New Client Stretch sale"
+      }
+    }
   }
 ]
